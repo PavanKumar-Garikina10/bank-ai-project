@@ -1,0 +1,24 @@
+BANK LENDING POLICY – INTERNAL COMPLIANCE DOCUMENT
+
+1. Debt-to-Income (DTI) Rule:
+Loan applications must not exceed 5 times the applicant's annual income.
+
+2. Credit Score Requirement:
+Loan applicants with a credit score below 600 must undergo manual review.
+
+3. High-Risk Transaction History:
+If a customer has a history of high fraud probability or suspicious transactions,
+loan approval must require additional verification.
+
+4. Large Loan Restriction:
+Loans exceeding $300,000 require senior compliance approval.
+
+5. Risk Classification:
+If fraud probability is greater than 0.75, the loan must be rejected automatically.
+
+6. Moderate Risk Handling:
+If fraud probability is between 0.5 and 0.75, the application must go to manual review.
+
+7. Low Risk Handling:
+If fraud probability is below 0.5 and no compliance violations exist,
+loan may proceed for approval.

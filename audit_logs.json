@@ -1,0 +1,38 @@
+[
+    {
+        "timestamp": "2026-02-18T23:10:32.404388",
+        "input": {
+            "amount": 1000.0,
+            "credit_score": 720,
+            "loan_amount": 100000.0,
+            "annual_income": 90000.0
+        },
+        "fraud_probability": 0.0,
+        "decision": "APPROVE",
+        "explanation": "The loan application was approved due to a low fraud probability (0.0) and no compliance violations, which falls under our Low Risk Handling policy."
+    },
+    {
+        "timestamp": "2026-02-18T23:13:17.459769",
+        "input": {
+            "amount": 7000.0,
+            "credit_score": 600,
+            "loan_amount": 200000.0,
+            "annual_income": 50000.0
+        },
+        "fraud_probability": 0.03,
+        "decision": "APPROVE",
+        "explanation": "The application was approved because the fraud probability (0.03) falls below the threshold for manual review (0.5). Since it's also less than the rejection threshold (0.75), the final decision was to APPROVE the loan according to the policy."
+    },
+    {
+        "timestamp": "2026-02-18T23:52:16.710991",
+        "input": {
+            "amount": 9000.0,
+            "credit_score": 550,
+            "loan_amount": 350000.0,
+            "annual_income": 60000.0
+        },
+        "fraud_probability": 1.0,
+        "decision": "REJECT",
+        "explanation": "The application was automatically rejected due to a high fraud probability (1.0) exceeding the risk threshold of 0.75, which is governed by Policy Context #5."
+    }
+]

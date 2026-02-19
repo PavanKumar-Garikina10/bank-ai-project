@@ -1,0 +1,98 @@
+[
+    {
+        "timestamp": "2026-02-18T19:54:13.308343",
+        "input": {
+            "amount": 9000.0,
+            "credit_score": 550,
+            "loan_amount": 350000.0,
+            "annual_income": 60000.0
+        },
+        "fraud_probability": 1.0,
+        "decision": "APPROVE",
+        "reason": ""
+    },
+    {
+        "timestamp": "2026-02-18T20:00:21.188162",
+        "input": {
+            "amount": 9000.0,
+            "credit_score": 550,
+            "loan_amount": 350000.0,
+            "annual_income": 60000.0
+        },
+        "fraud_probability": 1.0,
+        "decision": "MANUAL REVIEW",
+        "reason": "Fraud probability (1.0) exceeds moderate risk threshold, requiring manual review."
+    },
+    {
+        "timestamp": "2026-02-18T20:05:09.608216",
+        "input": {
+            "amount": 9000.0,
+            "credit_score": 550,
+            "loan_amount": 350000.0,
+            "annual_income": 60000.0
+        },
+        "fraud_probability": 1.0,
+        "decision": "MANUAL REVIEW",
+        "reason": "Fraud probability (1.0) exceeds the threshold for automatic rejection (0.75), but credit score is below the threshold for automated approval."
+    },
+    {
+        "timestamp": "2026-02-18T22:14:50.417938",
+        "input": {
+            "amount": 9000.0,
+            "credit_score": 550,
+            "loan_amount": 350000.0,
+            "annual_income": 60000.0
+        },
+        "fraud_probability": 1.0,
+        "decision": "MANUAL REVIEW",
+        "reason": "Fraud probability (1.0) exceeds the threshold for moderate risk handling, requiring manual review."
+    },
+    {
+        "timestamp": "2026-02-18T22:19:55.462548",
+        "input": {
+            "amount": 9000.0,
+            "credit_score": 550,
+            "loan_amount": 350000.0,
+            "annual_income": 60000.0
+        },
+        "fraud_probability": 1.0,
+        "decision": "MANUAL REVIEW",
+        "reason": "Fraud probability (1.0) is within the moderate risk handling range (0.5-0.75), requiring manual review."
+    },
+    {
+        "timestamp": "2026-02-18T22:41:07.870195",
+        "input": {
+            "amount": 9000.0,
+            "credit_score": 550,
+            "loan_amount": 350000.0,
+            "annual_income": 60000.0
+        },
+        "fraud_probability": 1.0,
+        "decision": "REJECT",
+        "explanation": "The final decision to REJECT the loan application was made because the Fraud Probability score of 1.0 exceeds the threshold of 0.75 set in Policy Context 5, indicating a high risk of fraud. As a result, according to the policy, the loan must be rejected automatically, without further review or consideration."
+    },
+    {
+        "timestamp": "2026-02-18T22:47:53.831973",
+        "input": {
+            "amount": 9000.0,
+            "credit_score": 550,
+            "loan_amount": 350000.0,
+            "annual_income": 60000.0
+        },
+        "fraud_probability": 1.0,
+        "decision": "REJECT",
+        "explanation": "Based on the provided policy context and fraud probability of 1.0, the application has been automatically rejected due to exceeding the risk threshold. According to Policy Context 5, if the fraud probability is greater than 0.75, the loan must be rejected automatically. Therefore, this decision was made because the calculated fraud probability exceeded the predetermined threshold, triggering an automatic rejection of the loan."
+    },
+    {
+        "timestamp": "2026-02-18T22:51:03.192128",
+        "input": {
+            "amount": 9000.0,
+            "credit_score": 550,
+            "loan_amount": 350000.0,
+            "annual_income": 60000.0
+        },
+        "fraud_probability": 1.0,
+        "decision": "REJECT",
+        "explanation": "Based on the provided policy context and fraud probability of 1.0, the final decision to REJECT the application is justified because the fraud probability exceeds the threshold of 0.75, which is specified in Policy Context 5: Risk Classification. This indicates that the risk associated with the application is considered high, and as a result, the loan must be rejected automatically."
+    }
+]

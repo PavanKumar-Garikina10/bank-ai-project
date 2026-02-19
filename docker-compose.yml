@@ -1,0 +1,25 @@
+version: "3.9"
+
+services:
+
+  backend:
+    build: .
+    container_name: bank-ai-backend
+    ports:
+      - "8000:8000"
+    restart: always
+
+  dashboard:
+    image: python:3.11-slim
+    container_name: bank-ai-dashboard
+    working_dir: /app
+    volumes:
+      - .:/app
+    command: >
+      sh -c "pip install streamlit requests &&
+             streamlit run ui/dashboard.py --server.port 8501 --server.address 0.0.0.0"
+    ports:
+      - "8501:8501"
+    depends_on:
+      - backend
+    restart: always
